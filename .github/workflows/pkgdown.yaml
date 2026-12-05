@@ -93,6 +93,7 @@ jobs:
         uses: actions/download-artifact@v4
         with:
           artifact-ids: ${{ needs.coverage.outputs.artifact-id }}
+          merge-multiple: true
           path: docs/coverage
 
       - name: Verify the coverage links and assets
@@ -127,6 +128,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           artifact-ids: ${{ needs.pkgdown.outputs.artifact-id }}
+          merge-multiple: true
           path: docs
 
       - name: Deploy to the existing GitHub Pages branch
