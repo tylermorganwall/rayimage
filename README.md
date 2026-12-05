@@ -10,8 +10,8 @@ badge](https://tylermorganwall.r-universe.dev/badges/:name)](https://tylermorgan
 [![rayrender status
 badge](https://tylermorganwall.r-universe.dev/badges/rayimage)](https://tylermorganwall.r-universe.dev/rayimage)
 ![cran-badge rayrender
-package](http://www.r-pkg.org/badges/version/rayimage) [![Codecov test
-coverage](https://codecov.io/gh/tylermorganwall/rayimage/graph/badge.svg)](https://app.codecov.io/gh/tylermorganwall/rayimage)
+package](http://www.r-pkg.org/badges/version/rayimage)
+[![Coverage](https://www.rayimage.dev/coverage/coverage.svg)](https://www.rayimage.dev/coverage/)
 [![R-CMD-check](https://github.com/tylermorganwall/rayimage/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/tylermorganwall/rayimage/actions/workflows/R-CMD-check.yaml)
 <!-- badges: end -->
 
