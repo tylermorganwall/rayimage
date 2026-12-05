@@ -13,6 +13,8 @@ reference:
       - render_gamma_linear
       - render_to_display
       - render_white_balance
+      - estimate_environment_white
+      - render_environment_white_balance
   - title: "Whole Image Size Transformations"
     desc: "Functions for cropping, resizing, rotating, and resampling images."
     contents:
@@ -42,6 +44,7 @@ reference:
       - render_sprite_overlay
       - render_stack
       - render_text_image
+      - render_tagline
       - render_title
   - title: "Plotting and Saving Images"
     desc: "Functions for displaying/saving images"
@@ -86,6 +89,8 @@ navbar:
     - icon: fa-newspaper-o
       text: "Changelog"
       href: news/index.html
+    - text: "Coverage"
+      href: coverage/index.html
   right:
     - icon: fa-file-code-o
       text: "functions"
